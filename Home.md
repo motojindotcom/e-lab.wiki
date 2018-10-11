@@ -6,5 +6,7 @@ Welcome to the e-lab wiki!
 
 [[Digital Sketches|Digital Sketches]] 
 
+[[Component Sketches|Component Sketches]] 
+
 ---
 > 参考ウェブページ：[Arduino - BuiltInExamples](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
