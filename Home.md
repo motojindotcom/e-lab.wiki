@@ -8,5 +8,7 @@ Welcome to the e-lab wiki!
 
 [[Component Sketches|Component Sketches]] 
 
+[[Instruments| Instruments]]
+
 ---
 > 参考ウェブページ：[Arduino - BuiltInExamples](https://www.arduino.cc/en/Tutorial/BuiltInExamples)
